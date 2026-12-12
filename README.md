@@ -92,6 +92,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0002-add-two-numbers](https://github.com/NishthaSingh24/Leetcode-progress/tree/master/0002-add-two-numbers) |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/NishthaSingh24/Leetcode-progress/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0148-sort-list](https://github.com/NishthaSingh24/Leetcode-progress/tree/master/0148-sort-list) |
+| [0876-middle-of-the-linked-list](https://github.com/NishthaSingh24/Leetcode-progress/tree/master/0876-middle-of-the-linked-list) |
 ## Math
 |  |
 | ------- |
@@ -141,6 +142,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0349-intersection-of-two-arrays](https://github.com/NishthaSingh24/Leetcode-progress/tree/master/0349-intersection-of-two-arrays) |
 | [0392-is-subsequence](https://github.com/NishthaSingh24/Leetcode-progress/tree/master/0392-is-subsequence) |
 | [0680-valid-palindrome-ii](https://github.com/NishthaSingh24/Leetcode-progress/tree/master/0680-valid-palindrome-ii) |
+| [0876-middle-of-the-linked-list](https://github.com/NishthaSingh24/Leetcode-progress/tree/master/0876-middle-of-the-linked-list) |
 | [0977-squares-of-a-sorted-array](https://github.com/NishthaSingh24/Leetcode-progress/tree/master/0977-squares-of-a-sorted-array) |
 | [2486-append-characters-to-string-to-make-subsequence](https://github.com/NishthaSingh24/Leetcode-progress/tree/master/2486-append-characters-to-string-to-make-subsequence) |
 | [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/NishthaSingh24/Leetcode-progress/tree/master/2824-count-pairs-whose-sum-is-less-than-target) |
