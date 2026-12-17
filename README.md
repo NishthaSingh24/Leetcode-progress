@@ -32,6 +32,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0168-excel-sheet-column-title](https://github.com/NishthaSingh24/Leetcode-progress/tree/master/0168-excel-sheet-column-title) |
 | [0290-word-pattern](https://github.com/NishthaSingh24/Leetcode-progress/tree/master/0290-word-pattern) |
 | [0344-reverse-string](https://github.com/NishthaSingh24/Leetcode-progress/tree/master/0344-reverse-string) |
+| [0345-reverse-vowels-of-a-string](https://github.com/NishthaSingh24/Leetcode-progress/tree/master/0345-reverse-vowels-of-a-string) |
 | [0389-find-the-difference](https://github.com/NishthaSingh24/Leetcode-progress/tree/master/0389-find-the-difference) |
 | [0392-is-subsequence](https://github.com/NishthaSingh24/Leetcode-progress/tree/master/0392-is-subsequence) |
 | [0482-license-key-formatting](https://github.com/NishthaSingh24/Leetcode-progress/tree/master/0482-license-key-formatting) |
@@ -151,6 +152,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0202-happy-number](https://github.com/NishthaSingh24/Leetcode-progress/tree/master/0202-happy-number) |
 | [0234-palindrome-linked-list](https://github.com/NishthaSingh24/Leetcode-progress/tree/master/0234-palindrome-linked-list) |
 | [0344-reverse-string](https://github.com/NishthaSingh24/Leetcode-progress/tree/master/0344-reverse-string) |
+| [0345-reverse-vowels-of-a-string](https://github.com/NishthaSingh24/Leetcode-progress/tree/master/0345-reverse-vowels-of-a-string) |
 | [0349-intersection-of-two-arrays](https://github.com/NishthaSingh24/Leetcode-progress/tree/master/0349-intersection-of-two-arrays) |
 | [0392-is-subsequence](https://github.com/NishthaSingh24/Leetcode-progress/tree/master/0392-is-subsequence) |
 | [0541-reverse-string-ii](https://github.com/NishthaSingh24/Leetcode-progress/tree/master/0541-reverse-string-ii) |
