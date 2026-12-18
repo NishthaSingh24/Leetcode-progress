@@ -65,6 +65,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0414-third-maximum-number](https://github.com/NishthaSingh24/Leetcode-progress/tree/master/0414-third-maximum-number) |
 | [0457-circular-array-loop](https://github.com/NishthaSingh24/Leetcode-progress/tree/master/0457-circular-array-loop) |
 | [0485-max-consecutive-ones](https://github.com/NishthaSingh24/Leetcode-progress/tree/master/0485-max-consecutive-ones) |
+| [0724-find-pivot-index](https://github.com/NishthaSingh24/Leetcode-progress/tree/master/0724-find-pivot-index) |
 | [0977-squares-of-a-sorted-array](https://github.com/NishthaSingh24/Leetcode-progress/tree/master/0977-squares-of-a-sorted-array) |
 | [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/NishthaSingh24/Leetcode-progress/tree/master/2824-count-pairs-whose-sum-is-less-than-target) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/NishthaSingh24/Leetcode-progress/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
@@ -336,4 +337,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0142-linked-list-cycle-ii](https://github.com/NishthaSingh24/Leetcode-progress/tree/master/0142-linked-list-cycle-ii) |
 | [0202-happy-number](https://github.com/NishthaSingh24/Leetcode-progress/tree/master/0202-happy-number) |
 | [0457-circular-array-loop](https://github.com/NishthaSingh24/Leetcode-progress/tree/master/0457-circular-array-loop) |
+## Prefix Sum
+|  |
+| ------- |
+| [0724-find-pivot-index](https://github.com/NishthaSingh24/Leetcode-progress/tree/master/0724-find-pivot-index) |
 <!---LeetCode Topics End-->
