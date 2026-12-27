@@ -52,6 +52,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2486-append-characters-to-string-to-make-subsequence](https://github.com/NishthaSingh24/Leetcode-progress/tree/master/2486-append-characters-to-string-to-make-subsequence) |
 | [3090-maximum-length-substring-with-two-occurrences](https://github.com/NishthaSingh24/Leetcode-progress/tree/master/3090-maximum-length-substring-with-two-occurrences) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/NishthaSingh24/Leetcode-progress/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+| [3894-traffic-signal-color](https://github.com/NishthaSingh24/Leetcode-progress/tree/master/3894-traffic-signal-color) |
 ## Array
 |  |
 | ------- |
@@ -139,6 +140,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3723-maximize-sum-of-squares-of-digits](https://github.com/NishthaSingh24/Leetcode-progress/tree/master/3723-maximize-sum-of-squares-of-digits) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/NishthaSingh24/Leetcode-progress/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3870-count-commas-in-range](https://github.com/NishthaSingh24/Leetcode-progress/tree/master/3870-count-commas-in-range) |
+| [3894-traffic-signal-color](https://github.com/NishthaSingh24/Leetcode-progress/tree/master/3894-traffic-signal-color) |
 ## Recursion
 |  |
 | ------- |
@@ -199,6 +201,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0258-add-digits](https://github.com/NishthaSingh24/Leetcode-progress/tree/master/0258-add-digits) |
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/NishthaSingh24/Leetcode-progress/tree/master/3069-distribute-elements-into-two-arrays-i) |
 | [3842-toggle-light-bulbs](https://github.com/NishthaSingh24/Leetcode-progress/tree/master/3842-toggle-light-bulbs) |
+| [3894-traffic-signal-color](https://github.com/NishthaSingh24/Leetcode-progress/tree/master/3894-traffic-signal-color) |
 ## Tree
 |  |
 | ------- |
