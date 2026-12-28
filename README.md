@@ -40,6 +40,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0345-reverse-vowels-of-a-string](https://github.com/NishthaSingh24/Leetcode-progress/tree/master/0345-reverse-vowels-of-a-string) |
 | [0389-find-the-difference](https://github.com/NishthaSingh24/Leetcode-progress/tree/master/0389-find-the-difference) |
 | [0392-is-subsequence](https://github.com/NishthaSingh24/Leetcode-progress/tree/master/0392-is-subsequence) |
+| [0412-fizz-buzz](https://github.com/NishthaSingh24/Leetcode-progress/tree/master/0412-fizz-buzz) |
 | [0482-license-key-formatting](https://github.com/NishthaSingh24/Leetcode-progress/tree/master/0482-license-key-formatting) |
 | [0541-reverse-string-ii](https://github.com/NishthaSingh24/Leetcode-progress/tree/master/0541-reverse-string-ii) |
 | [0678-valid-parenthesis-string](https://github.com/NishthaSingh24/Leetcode-progress/tree/master/0678-valid-parenthesis-string) |
@@ -134,6 +135,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0202-happy-number](https://github.com/NishthaSingh24/Leetcode-progress/tree/master/0202-happy-number) |
 | [0258-add-digits](https://github.com/NishthaSingh24/Leetcode-progress/tree/master/0258-add-digits) |
 | [0292-nim-game](https://github.com/NishthaSingh24/Leetcode-progress/tree/master/0292-nim-game) |
+| [0412-fizz-buzz](https://github.com/NishthaSingh24/Leetcode-progress/tree/master/0412-fizz-buzz) |
 | [0492-construct-the-rectangle](https://github.com/NishthaSingh24/Leetcode-progress/tree/master/0492-construct-the-rectangle) |
 | [2409-count-days-spent-together](https://github.com/NishthaSingh24/Leetcode-progress/tree/master/2409-count-days-spent-together) |
 | [3345-smallest-divisible-digit-product-i](https://github.com/NishthaSingh24/Leetcode-progress/tree/master/3345-smallest-divisible-digit-product-i) |
@@ -199,6 +201,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0067-add-binary](https://github.com/NishthaSingh24/Leetcode-progress/tree/master/0067-add-binary) |
 | [0258-add-digits](https://github.com/NishthaSingh24/Leetcode-progress/tree/master/0258-add-digits) |
+| [0412-fizz-buzz](https://github.com/NishthaSingh24/Leetcode-progress/tree/master/0412-fizz-buzz) |
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/NishthaSingh24/Leetcode-progress/tree/master/3069-distribute-elements-into-two-arrays-i) |
 | [3842-toggle-light-bulbs](https://github.com/NishthaSingh24/Leetcode-progress/tree/master/3842-toggle-light-bulbs) |
 | [3894-traffic-signal-color](https://github.com/NishthaSingh24/Leetcode-progress/tree/master/3894-traffic-signal-color) |
